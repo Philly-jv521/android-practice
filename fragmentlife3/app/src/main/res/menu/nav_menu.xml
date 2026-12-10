@@ -1,0 +1,24 @@
+<!-- 定义一个菜单资源文件，用于应用程序的导航或选项菜单 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 定义菜单项：导航到聊天界面 -->
+    <item
+        android:id="@+id/navigation_chat"
+        android:icon="@drawable/ic_chat"
+        android:title="聊天" />
+    <!-- 定义菜单项：导航到通讯录界面 -->
+    <item
+        android:id="@+id/navigation_record"
+        android:icon="@drawable/ic_record"
+        android:title="通讯录" />
+    <!-- 定义菜单项：导航到发现界面 -->
+    <item
+        android:id="@+id/navigation_find"
+        android:icon="@drawable/ic_find"
+        android:title="发现" />
+    <!-- 定义菜单项：导航到个人中心界面 -->
+    <item
+        android:id="@+id/navigation_my"
+        android:icon="@drawable/ic_my"
+        android:title="我的" />
+</menu>
+

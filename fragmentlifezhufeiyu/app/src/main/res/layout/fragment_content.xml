@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+            <TextView
+                android:id="@+id/tvtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="人民日报：让各国人民共享经济全球化和世界经济增长成果"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/tvcontent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:layout_weight="1"
+                android:gravity="top"
+                android:padding="8dp"
+                android:text="      追求幸福生活是各国人民的共同愿望，顺应人民期待、推动人类进步是历史赋予的时代责任。  “推动经济全球化朝着更加开放、包容、普惠、平衡、共赢的方向发展，让各国人民共享经济全球化和世界经济增长成果。”在首届中国国际进口博览会开幕式主旨演讲中，习近平主席呼吁各国超越差异和分歧，发挥各自优势，推动包容发展，展现了中国作为负责任大国的道义与担当。"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
+

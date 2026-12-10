@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 定义导航图，用于管理应用中的导航流程 -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_chat">
+    <!-- 定义一个党史精神功能的片段 -->
+    <fragment
+        android:id="@+id/navigation_partyspirit"
+        android:name="com.derry.fragmentlife.fragment.PartySpiritFragment"
+        android:label="党史精神"
+        tools:layout="@layout/fragment_party_spirit">
+    </fragment>
+    <!-- 定义一个聊天功能的片段 -->
+    <fragment
+        android:id="@+id/navigation_chat"
+        android:name="com.derry.fragmentlife.fragment.fragment1"
+        android:label="聊天"
+        tools:layout="@layout/fragment_fragment1">
+    </fragment>
+    <!-- 定义一个通讯录功能的片段，作为导航的起始点 -->
+    <fragment
+        android:id="@+id/navigation_record"
+        android:name="com.derry.fragmentlife.fragment.fragment2"
+        android:label="通讯录"
+        tools:layout="@layout/fragment_fragment2">
+    </fragment>
+    <!-- 定义一个发现功能的片段 -->
+    <fragment
+        android:id="@+id/navigation_find"
+        android:name="com.derry.fragmentlife.fragment.fragment3"
+        android:label="发现"
+        tools:layout="@layout/fragment_fragment3">
+    </fragment>
+    <!-- 定义一个我的功能的片段 -->
+    <fragment
+        android:id="@+id/navigation_my"
+        android:name="com.derry.fragmentlife.fragment.fragment4"
+        android:label="我的"
+        tools:layout="@layout/fragment_fragment4">
+    </fragment>
+</navigation>

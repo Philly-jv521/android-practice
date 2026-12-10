@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="PartySpiritKey2">
+        <item>1 伟大抗美援朝精神，弥足珍贵的精神财富</item>
+        <item>2 两弹一星精神</item>
+        <item>3 让学习雷锋精神在祖国大地上惠然乘风</item>
+        <item>4 学习弘扬焦裕禄精神</item>
+        <item>5 传承大运精神，凝聚奋进力量</item>
+        <item>6 红旗精神代代相传</item>
+    </string-array>
+
+    <string-array name="PartySpiritContent2">
+        <item>伟大抗美援朝精神，弥足珍贵的精神财富</item>
+        <item>两弹一星精神</item>
+        <item>让学习雷锋精神在祖国大地上惠然乘风</item>
+        <item>学习弘扬焦裕禄精神</item>
+        <item>传承大运精神，凝聚奋进力量</item>
+        <item>红旗精神代代相传</item>
+    </string-array>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">study6</string>
+
+    <string name="btn_auto">自动增加进度</string>
+
+    <string name="btn_hand">手动增加进度</string>
+
+    <string name="main_progress">进度条</string>
+
+    <string name="main_title">ProgressBar Demol</string>
+</resources>
